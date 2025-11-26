@@ -1,0 +1,17 @@
+ls - lista os arquivos dentro da pasta
+cd - entra nos diretórios
+pwd - mostra diretório de trabalho
+cat - mostra o que tem dentro do arquivo
+ls -a - mostra os arquivos ocultos dentro da pasta
+rm .git - remove arquivo ou diretorio
+pra limpar o terminal: ctrl L
+
+CONFIGURANDO O GIT:
+git config --global user.email ""
+git config --global user.name ""
+
+USANDO O GIT:
+git init . (permite que a pasta vire versionavel)
+git status (mostra onde você ta e se tem alguma alteração, basicamente o status)
+git add (adiciona o arquivo para o commit)
+git commit -m "coloca uma msg aqui" (commita o arquivo)

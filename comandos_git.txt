@@ -1,0 +1,4 @@
+git init . -> cria um repositorio na pasta atual
+git status -> mostra o status do trabalho
+git add nome_arquivo ->
+git commit -m "msg" -> faz o commit
