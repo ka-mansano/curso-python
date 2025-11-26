@@ -1,0 +1,12 @@
+ls - lista os arquivos dentro da pasta
+cd - entra nos diretórios
+pwd - mostra diretório de trabalho
+cat - mostra o que tem dentro do arquivo
+ls -a - mostra os arquivos ocultos dentro da pasta
+rm -rf .git - exclui a pasta criada com o git init CUIDADO NUNCA USAR
+
+pra limpar o terminal: ctrl L
+
+USANDO O GIT:
+
+git init . (permite que a pasta vire versionavel)
